@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qpkdj.github.io/nebras-pos-web/sitemap.xml
